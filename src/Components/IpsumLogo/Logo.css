@@ -1,0 +1,13 @@
+.logos-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 165px;
+    padding-top: 100px;
+} 
+@media (max-width:768px) {
+    .logos-container{
+        flex-direction: column;
+        gap: 70px;
+    }
+}

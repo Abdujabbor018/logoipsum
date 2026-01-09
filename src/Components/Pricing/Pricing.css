@@ -1,0 +1,255 @@
+.pricing-buttons {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 344px;
+  height: 65px;
+  background-color: #F5F7FF;
+  border-radius: 10px;
+  padding: 0;
+  margin: 0 auto;
+  overflow: hidden;
+  left: 200px;
+}
+
+.pricing-btn {
+  flex: 1;
+  height: 100%;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  z-index: 2;
+  font-size: 16px;
+  font-weight: 600;
+  color: rgba(25, 25, 27, 1);
+  transition: color 0.3s ease;
+}
+
+.pricing-btn.active {
+  color: #FFFFFF;
+}
+
+.selection-slider {
+  position: absolute;
+  width: 172px;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: #5D5FEF;
+  transition: all 0.3s ease;
+  z-index: 1;
+}
+
+.selection-slider.left {
+  transform: translateX(0);
+  border-radius: 10px 0 0 10px;
+}
+
+.selection-slider.right {
+  transform: translateX(100%);
+  border-radius: 0 10px 10px 0;
+}
+
+.pricing-text {
+  font-weight: 700;
+  font-size: 60px;
+  line-height: 70px;
+  letter-spacing: -1.88px;
+
+}
+
+.pricing-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.pricing-bottom{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 100px;
+  padding-top: 100px;
+}
+.pricing-card{
+  width: 330px;
+height: 441px;
+top: 2896px;
+left: 185px;
+background-color: rgba(248, 248, 248, 1);
+text-align: center;
+border-radius: 15px;
+transition: 0.3s ease;
+}
+.pricing-card-name{
+  position: relative;
+  top: -15px;
+  padding-top: 30px;
+  font-family: "DM Sans", "sans-serif";
+font-weight: 400;
+font-size: 18px;
+line-height: 28px;
+letter-spacing: -0.56px;
+text-align: center;
+color: rgba(105, 104, 113, 1);
+}
+.card-price{
+  font-family: "DM Sans", "sans-serif";
+font-weight: 700;
+font-size: 60px;
+line-height: 56px;
+letter-spacing: -1.03px;
+text-align: center;
+padding-bottom: 30px;
+}
+.card-status,
+.card-storage,
+.card-limit
+{
+font-weight: 400;
+font-size: 17px;
+line-height: 50px;
+letter-spacing: -0.53px;
+text-align: center;
+color: rgba(105, 104, 113, 1);
+}
+
+.card-button {
+  font-family: "DM Sans" , "sans-serif";
+ width: 285px;
+ height: 60px;
+ border: unset;
+ border-radius: 10px;
+color: rgba(84, 84, 212, 1);
+ z-index: 1;
+ position: relative;
+ font-weight: 1000;
+ font-size: 17px;
+ -webkit-box-shadow: 4px 8px 19px -3px rgba(0,0,0,0.27);
+ box-shadow: 4px 8px 19px -3px rgba(0,0,0,0.27);
+ transition: all 250ms;
+ overflow: hidden;
+margin-top: 40px;
+background-color: white;
+}
+
+.card-button::before {
+ content: "";
+ position: absolute;
+ top: 0;
+ left: 0;
+ height: 100%;
+ width: 0;
+ border-radius: 15px;
+ background-color: #212121;
+ z-index: -1;
+ -webkit-box-shadow: 4px 8px 19px -3px rgba(0,0,0,0.27);
+ box-shadow: 4px 8px 19px -3px rgba(0,0,0,0.27);
+ transition: all 450ms
+}
+
+.card-button:hover {
+ color: #e8e8e8;
+ cursor: pointer;
+}
+
+.card-button:hover::before {
+ width: 100%;
+}
+
+
+.month{
+  font-size: 40px; 
+  font-weight: 700; 
+}
+.pricing-card:hover{
+  background-color: rgba(255, 113, 67, 1);
+  cursor: pointer;
+  transform: scale(1.07);
+  color: white;
+}
+
+.pricing-card:hover .card-name,
+.pricing-card:hover .card-status,
+.pricing-card:hover .card-storage,
+.pricing-card:hover .card-limit,
+.pricing-card:hover .card-price {
+    color: white;
+}
+
+
+.pricing-card:hover .card-button {
+   background-color: rgba(159, 57, 25, 1);
+   color: white;
+}
+
+@media (max-width: 1200px) {
+    .pricing-text {
+        font-size: 48px;
+        line-height: 58px;
+    }
+    .pricing-buttons {
+        left: 0; 
+    }
+    .pricing-card {
+        width: 30%;
+    }
+}
+
+
+@media (max-width: 992px) {
+    .pricing-top {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+    .pricing-text br {
+        display: none;
+    }
+    .pricing-bottom {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+    }
+    .pricing-card {
+        width: 45%;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .pricing-text {
+        font-size: 36px;
+        line-height: 44px;
+    }
+    .pricing-buttons {
+        width: 280px; 
+        height: 55px;
+    }
+    .selection-slider {
+        width: 140px;
+    }
+    .pricing-bottom {
+        padding-top: 50px;
+    }
+    .pricing-card {
+        width: 100%; 
+        max-width: 350px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .pricing-text {
+        font-size: 28px;
+        line-height: 36px;
+    }
+    .card-price {
+        font-size: 45px;
+    }
+    .month {
+        font-size: 25px;
+    }
+    .card-button {
+        width: 90%;
+    }
+}

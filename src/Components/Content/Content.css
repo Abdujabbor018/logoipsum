@@ -1,0 +1,73 @@
+.content-container{
+    padding-top: 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding-bottom: 200px;
+}
+.card-name{
+font-weight: 700;
+font-size: 24px;
+line-height: 36px;
+text-align: center;
+font-family: "DM Sans" , "sans-serif";
+padding-bottom: 20px;
+color: rgba(25, 25, 27, 1);
+}
+
+.card-info{
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+text-align: center;
+color: rgba(105, 104, 113, 1);
+}
+
+
+
+@media (max-width: 1024px) {
+    .content-container {
+        padding-top: 100px;
+        padding-bottom: 100px;
+        gap: 20px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .content-container {
+        flex-direction: column; 
+        gap: 50px;
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+    .card-info br {
+        display: none;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .content-container {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+    
+    .card-name {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .card-info {
+        font-size: 15px;
+        padding: 0 10px; 
+    }
+
+    .card img {
+        width: 60px; 
+        height: auto;
+    }
+}
+

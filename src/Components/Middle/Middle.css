@@ -1,0 +1,98 @@
+.middle-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 150px;;
+}
+.middle-text{
+    font-family: "DM Sans", "sans-serif";
+font-weight: 650;
+font-size: 50px;
+line-height: 57px;
+color: rgba(25, 25, 27, 1);
+padding-bottom: 20px;
+}
+.middle-info{
+font-weight: 400;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: -0.63px;
+color: rgba(105, 104, 113, 1);
+padding-bottom: 40px;
+}
+.middle-link {
+    color: rgba(84, 84, 212, 1);
+    position: relative;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    padding-bottom: 4px;
+    transition: color 0.25s ease;
+    cursor: pointer;
+    font-family: "DM Sans", sans-serif;
+}
+
+.middle-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0%;
+    height: 3px;
+    background: rgba(84, 84, 212, 1);
+    transition: width 0.25s ease;
+}
+
+.middle-link:hover::after {
+    width: 100%;
+}
+
+.middle-link.active::after {
+    width: 100%;
+}
+
+.middle-link.active {
+    color: rgba(84, 84, 212, 1)
+}
+
+@media (max-width: 1024px) {
+    .middle-container {
+        margin-top: 80px; 
+        padding: 0 20px;
+    }
+    .middle-text {
+        font-size: 40px;
+        line-height: 48px;
+    }
+}
+
+@media (max-width: 768px) {
+    .middle-container {
+        flex-direction: column-reverse; 
+        text-align: center;
+        margin-top: 50px;
+        gap: 30px;
+    }
+
+
+    .middle-text {
+        font-size: 32px;
+        line-height: 38px;
+    }
+
+    .middle-info {
+        font-size: 18px;
+        line-height: 26px;
+        padding-bottom: 25px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+    .middle-text {
+        font-size: 26px;
+        line-height: 32px;
+    }
+    
+}

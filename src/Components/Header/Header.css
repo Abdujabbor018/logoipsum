@@ -1,0 +1,173 @@
+.header-container{
+    padding-top: 120px;
+    display: flex;
+    justify-content: space-between;
+}
+.header-text{
+font-weight: 700;
+font-size: 80px;
+line-height: 77px;
+letter-spacing: -2.5px;
+color: rgba(25, 25, 27, 1);
+padding-bottom: 30px;
+padding-top: 100px;
+}
+.header-info{
+font-weight: 400;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: -0.63px;
+color: rgba(105, 104, 113, 1);
+padding-bottom: 40px;;
+}
+.header-button1 {
+  font-size: 17px;
+  width: 211px;
+  height: 60px;
+  font-weight: 500;
+  background: rgba(84, 84, 212, 1);
+  color: white;
+  border: none;
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.6em;
+  cursor: pointer;
+}
+
+.gradient {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  border-radius: 0.6em;
+  margin-top: -0.25em;
+  background-image: linear-gradient(
+    rgba(0, 0, 0, 0),
+    rgba(0, 0, 0, 0),
+    rgba(0, 0, 0, 0.3)
+  );
+}
+
+.label {
+  position: relative;
+  top: -1px;
+}
+
+.transition {
+  transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  transition-duration: 500ms;
+  background-color: rgba(255, 113, 67, 1);
+  border-radius: 9999px;
+  width: 0;
+  height: 0;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+button:hover .transition {
+  width: 14em;
+  height: 14em;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+.scroll-arrow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
+  border: 1px solid #E2E8F0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+
+
+.header-buttons{
+    display: flex;
+    align-items: center;
+  gap: 40px;
+}
+
+@media (max-width: 1200px) {
+  .header-text {
+    font-size: 64px;
+    line-height: 64px;
+  }
+}
+
+@media (max-width: 992px) {
+  .header-container {
+    gap: 40px;
+  }
+
+  .header-text {
+    font-size: 56px;
+    line-height: 56px;
+    padding-top: 60px;
+  }
+
+  .header-info {
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  .header-container img {
+    width: 420px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: center;
+  }
+
+  .header-text {
+    font-size: 44px;
+    line-height: 48px;
+    padding-top: 40px;
+  }
+
+  .header-info {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  .header-buttons {
+    justify-content: center;
+  }
+
+  .header-container img {
+    width: 100%;
+    max-width: 360px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-text {
+    font-size: 34px;
+    line-height: 40px;
+  }
+
+  .header-info {
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  .header-buttons {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .scroll-arrow {
+    width: 52px;
+    height: 52px;
+  }
+}
